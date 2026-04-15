@@ -1,3 +1,9 @@
+
+
+# Azure App CI/CD - Badge statusu
+
+![CI Status](https://github.com/balickanatalka/azure_app2/workflows/CI%20-%20Backend%20Tests/badge.svg)
+
 # Hello World - Aplikacja z Docker Compose
 
 Aplikacja demonstracyjna łącząca Docker Compose, PostgreSQL i Azure Blob Storage.
